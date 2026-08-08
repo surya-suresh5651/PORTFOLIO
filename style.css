@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&family=Griffy&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Edu VIC WA NT Hand,
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 50px;
+    padding-right: 50px;
+    position: fixed;
+    width: 100%;
+    
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    margin: 0px 10px;
+    font-size: 40px;
+}
+nav a:hover{
+    color: orangered;
+    text-decoration: underline;
+}
+#home{
+    display: flex;
+}
+.home-section{
+    width: 50%;
+    height: 450px;
+}
+#home-text{
+    margin: 250px 0px 20px 50px;
+}
+#lname{
+    font-family: Dancing script;
+    font-size: 85px;
+    color: orangered;
+
+}
+#fname{
+    font-family: Dancing script;
+    font-size: 85px;
+    color: black;
+}
+#home-text p{
+    margin-top: 20px;
+    line-height: 2 cm 0px;
+    font-size: 35px;
+}
+#dwnd{
+    position: absolute;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+#images{
+    position: relative;
+    width: 500px;
+    height: 500px;
+
+
+}
+.shape{
+    position: absolute;
+    width: 1200px;
+    height: auto;
+    left: -100px;
+    top: 80px;
+    z-index: -1;
+    
+}
+.girl{
+    position: absolute;
+    width: 380px;
+    right: 30px;
+    top: 180px;
+    z-index: 1;
+}
+/* ABOUT */
+
+#about{
+    width:100%;
+    margin-top:180px;
+    padding:0px 50px;
+}
+
+.about-heading{
+    text-align:center;
+}
+
+.about-heading h1{
+    font-family:"Dancing Script", cursive;
+    font-size:60px;
+}
+
+.about-heading h3{
+    font-size:30px;
+    color:green;
+    margin-bottom:30px;
+}
+
+.about-box{
+    width:100%;
+    height:450px;
+    border:2px solid brown;
+    display:flex;
+    align-items:center;
+    padding:30px 40px;
+}
+
+.about-image{
+    width:40%;
+    position: absolute;
+    
+}
+
+.about-image img{
+    width:60%;
+    margin-left:30px;
+}
+
+.about-text{
+    width:60%;
+    
+}
+
+.about-text p{
+    font-size:24px;
+    line-height:40px;
+    text-align:justify;
+    margin-left: 850px;
+    width: 80%;
+    
+
+}
+
+.about-text h4{
+    font-size:24px;
+    margin-top:15px;
+    margin-left: 150px;
+}
